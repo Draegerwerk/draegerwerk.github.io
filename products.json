@@ -2314,34 +2314,34 @@
                         ]
                      },
                      {
-                        "text": "Emergency & Rescure Services",
+                        "text": "Emergency & Rescue Services",
                         "children": [
                            {
                               "text": "RAM Connector Licenses Agreements",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
-                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescure%20Services/RAM_Connector_Open_Source_Licenses.pdf"
+                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescue%20Services/RAM_Connector_Open_Source_Licenses.pdf"
                               }
                            },
                            {
                               "text": "RAM/FireGround Web Licenses Agreements",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
-                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescure%20Services/RAM_FireGround_Web_Open_Source_Licenses.pdf"
+                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescue%20Services/RAM_FireGround_Web_Open_Source_Licenses.pdf"
                               }
                            },
                            {
                               "text": "RAM Link Licenses Agreements",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
-                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescure%20Services/RAM_Link_Open_Source_Licenses.pdf"
+                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescue%20Services/RAM_Link_Open_Source_Licenses.pdf"
                               }
                            },
                            {
                               "text": "RAM Link Acknowledgement of Open Source Projects",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
-                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescure%20Services/RAM%20Link%20Acknowledgement%20of%20Open%20Source%20Projects.pdf"
+                                 "href": "assets/licenses/Safety%20Products/Service%20Products%20&%20Solutions%20SD/Web_Cloud_Solutions/Emergency%20&%20Rescue%20Services/RAM%20Link%20Acknowledgement%20of%20Open%20Source%20Projects.pdf"
                               }
                            }
                         ]
