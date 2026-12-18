@@ -1999,14 +1999,14 @@
                         "text": "Gas Detection Assist",
                         "children": [
                            {
-                              "text": "License Agreements",
+                              "text": "GDA_Opensource-License-Agreements",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
                                  "href": "assets/licenses/Safety%20Products/Gas%20Detection/Fixed%20Gas%20Detection/Gas%20Detection%20Assist/GDA_Opensource-License-Agreements.pdf"
                               }
                            },
                            {
-                              "text": "Acknowledgement of Open Source Projects",
+                              "text": "GDA_Opensource-License-Acknowledgement",
                               "icon": "fas fa-file-pdf",
                               "a_attr": {
                                  "href": "assets/licenses/Safety%20Products/Gas%20Detection/Fixed%20Gas%20Detection/Gas%20Detection%20Assist/GDA_Opensource-License-Acknowledgement.pdf"
