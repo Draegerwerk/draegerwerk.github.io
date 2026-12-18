@@ -1414,20 +1414,20 @@
                               ]
                            },
                            {
-                              "text": "3.n",
+                              "text": "3.0.n",
                               "children": [
                                  {
                                     "text": "License Agreements",
                                     "icon": "fas fa-file-pdf",
                                     "a_attr": {
-                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.n/CC300_AGREEMENT.pdf"
+                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.0.n/CC300_AGREEMENT.pdf"
                                     }
                                  },
                                  {
                                     "text": "Acknowledgement of Open Source Projects",
                                     "icon": "fas fa-file-pdf",
                                     "a_attr": {
-                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.n/CC300_ACK.pdf"
+                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.0.n/CC300_ACK.pdf"
                                     }
                                  },
                                  {
@@ -1445,6 +1445,39 @@
                                     "icon": "fab fa-github-square",
                                     "a_attr": {
                                        "href": "https://github.com/Draegerwerk/u-boot/releases/tag/PCS_3.2.0"
+                                    }
+                                 }
+                              ]
+                           },
+                           {
+                              "text": "3.1.n",
+                              "children": [
+                                 {
+                                    "text": "License Agreements",
+                                    "icon": "fas fa-file-pdf",
+                                    "a_attr": {
+                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.1.n/CC300_AGREEMENT.pdf"
+                                    }
+                                 },
+                                 {
+                                    "text": "Acknowledgement of Open Source Projects",
+                                    "icon": "fas fa-file-pdf",
+                                    "a_attr": {
+                                       "href": "assets/licenses/Hospital%20Products/System%20Products/Dräger%20hardware%20components/Connectivity%20Converter%20CC300/3.1.n/CC300_ACK.pdf"
+                                    }
+                                 },
+                                 {
+                                    "text": "WindRiver Third Party Legal Notices",
+                                    "icon": "fas fa-file-pdf",
+                                    "a_attr": {
+                                       "href": "assets/licenses/thirdparty_notices/WindRiver/VxWorks7/VxWorks7__ThirdPartyNotices_v6.0_25.09.pdf"
+                                    }
+                                 },
+                                 {
+                                    "text": "Das U-Boot sources",
+                                    "icon": "fab fa-github-square",
+                                    "a_attr": {
+                                       "href": "https://github.com/Draegerwerk/u-boot/tree/Draeger-v2025.04"
                                     }
                                  }
                               ]
